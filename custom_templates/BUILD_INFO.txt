@@ -1,0 +1,4 @@
+Godot Version: 4.8-stable
+Architectures: arm64 x86_64
+Profile: build_scripts/godot_android_minimal.py
+Template Size: 18263579 bytes

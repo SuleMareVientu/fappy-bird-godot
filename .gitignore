@@ -1,0 +1,24 @@
+# Local tools, Godot binaries, AVDs, and temporary build sources
+tools/
+.venv/
+
+# Godot local cache, credentials & import artifacts
+godot_project/.godot/
+export_credentials.cfg
+
+# Exported game APKs & QA captures
+builds/
+qa_screenshots/
+*.idsig
+
+# Local decompilation artifacts
+extracted/
+
+# OS / editor / Python noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.idea/
